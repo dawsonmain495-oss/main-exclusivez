@@ -780,3 +780,6 @@ footer {
 
 .work-thumb.playing .work-overlay { opacity: 0; }
 .work-thumb { cursor: pointer; }
+
+.pay-note { font-size: 12.5px; line-height: 1.5; opacity: .65; margin-top: 14px; }
+.pay-ask { display: inline-block; margin-top: 8px; font-size: 13px; color: inherit; opacity: .85; }
